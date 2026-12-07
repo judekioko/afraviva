@@ -336,6 +336,10 @@ function afravivaInitHeroReel(videosContainerId, captionId){
   const slides = [];
   AFRAVIVA_PROPERTIES.forEach(p => {
     (p.videos || []).forEach(v => {
+      // The reel fills a wide landscape box, so upright (portrait) clips get
+      // zoomed into a thin strip, and low-resolution ones look blurry. Those
+      // stay on their property pages only. Mark a clip `hero: false` to skip it.
+      if(v.portrait || v.hero === false) return;
       slides.push({
         src: v.src,
         poster: p.coverImage || "",

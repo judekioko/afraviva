@@ -61,7 +61,7 @@ const AFRAVIVA_PROPERTIES = [
     coverImage: "assets/img/marquis general view.jpg",
     artVariant: "towers",
     videos: [
-      { src: "assets/video/marquis video.mp4" }
+      { src: "assets/video/marquis video.mp4", hero: false }  // 848x478: too soft for the full-width homepage reel
     ],
     nearby: {
       dining: [
@@ -488,7 +488,7 @@ const AFRAVIVA_PROPERTIES = [
     artVariant: "towers",
     videos: [
       { src: "assets/video/enaki.mp4", label: "Walkthrough" },
-      { src: "assets/video/enaki interior.mp4", label: "Interior tour" }
+      { src: "assets/video/enaki interior.mp4", label: "Interior tour", hero: false }  // heavily compressed: too soft for the homepage reel
     ],
     nearby: {
       dining: [
