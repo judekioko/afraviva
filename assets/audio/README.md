@@ -1,6 +1,6 @@
 # Property soundtracks (placeholders)
 
-Every file here is a **placeholder**: a computer voice (Windows "Hazel")
+Every property file here is a **placeholder** (the homepage track is real): a computer voice (Windows "Hazel")
 over a generated music bed. Replace each one with the real recording,
 keeping the same file name, and the site picks it up with no code change.
 
@@ -13,7 +13,7 @@ keeping the same file name, and the site picks it up with no code change.
 | kai-apartments.mp3 | Where Diani meets the Indian Ocean… Kai Residency. |
 | enaki.mp3 | Beside Nairobi's Village Market… Enaki. |
 | sensei.mp3 | On the shores of Nyali, Mombasa… Sensei. |
-| home-theme.mp3 | Music only, loops on the homepage. |
+| kai-residency-theme.mp3 | Real audio: the soundtrack of the Kai Residency walkthrough video (assets/video/kai-walkthrough.mp4), volume-levelled with short fades. Loops on the homepage. |
 
 Each property file: about 2 s of music, the intro spoken softly (female
 voice, Kenyan English accent), then 30–40 s of the property's theme music
