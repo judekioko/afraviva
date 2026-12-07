@@ -2,7 +2,9 @@
 
 Every property file here is a **placeholder** (the homepage track is real): a computer voice (Windows "Hazel")
 over a generated music bed. Replace each one with the real recording,
-keeping the same file name, and the site picks it up with no code change.
+keeping the same file name, then delete that property's
+`audioPlaceholder: true` line in assets/js/properties-data.js. Until then the
+property page hides its Listen button.
 
 | File | Spoken intro (script for the voice artist) |
 | --- | --- |

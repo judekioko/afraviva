@@ -13,7 +13,8 @@
 const AFRAVIVA_PROPERTIES = [
   {
     slug: "the-marquis",
-    audio: "assets/audio/the-marquis.mp3",  // placeholder: computer voice over a generated music bed
+    audio: "assets/audio/the-marquis.mp3",
+    audioPlaceholder: true,  // hides the Listen button; delete this line once the real recording replaces the placeholder file
     audioIntro: "Between Kileleshwa and Lavington Green\u2026 Marquis Residency.",
     name: "Marquis Residency",
     developer: "Hayer One",
@@ -90,7 +91,8 @@ const AFRAVIVA_PROPERTIES = [
   },
   {
     slug: "capricorn",
-    audio: "assets/audio/capricorn.mp3",  // placeholder: computer voice over a generated music bed
+    audio: "assets/audio/capricorn.mp3",
+    audioPlaceholder: true,  // hides the Listen button; delete this line once the real recording replaces the placeholder file
     audioIntro: "In the heart of Kilimani, across from Yaya\u2026 Capricorn.",
     name: "Capricorn",
     developer: "Staroot",
@@ -160,7 +162,8 @@ const AFRAVIVA_PROPERTIES = [
   },
   {
     slug: "1870-west",
-    audio: "assets/audio/1870-west.mp3",  // placeholder: computer voice over a generated music bed
+    audio: "assets/audio/1870-west.mp3",
+    audioPlaceholder: true,  // hides the Listen button; delete this line once the real recording replaces the placeholder file
     audioIntro: "In the heart of Nairobi\u2019s Westlands\u2026 1870 West.",
     name: "1870 West",
     developer: "HassConsult",
@@ -226,7 +229,8 @@ const AFRAVIVA_PROPERTIES = [
   },
   {
     slug: "gemini",
-    audio: "assets/audio/gemini.mp3",  // placeholder: computer voice over a generated music bed
+    audio: "assets/audio/gemini.mp3",
+    audioPlaceholder: true,  // hides the Listen button; delete this line once the real recording replaces the placeholder file
     audioIntro: "In Nairobi\u2019s Brookside\u2026 Gemini Residency.",
     name: "Gemini",
     developer: "Staroot",
@@ -329,7 +333,8 @@ const AFRAVIVA_PROPERTIES = [
   },
   {
     slug: "kai-apartments",
-    audio: "assets/audio/kai-apartments.mp3",  // placeholder: computer voice over a generated music bed
+    audio: "assets/audio/kai-apartments.mp3",
+    audioPlaceholder: true,  // hides the Listen button; delete this line once the real recording replaces the placeholder file
     audioIntro: "Where Diani meets the Indian Ocean\u2026 Kai Residency.",
     name: "Kai Residency",
     developer: "HassConsult, AYCE Investments and Studio OMT Architects",
@@ -432,7 +437,8 @@ const AFRAVIVA_PROPERTIES = [
   },
   {
     slug: "enaki",
-    audio: "assets/audio/enaki.mp3",  // placeholder: computer voice over a generated music bed
+    audio: "assets/audio/enaki.mp3",
+    audioPlaceholder: true,  // hides the Listen button; delete this line once the real recording replaces the placeholder file
     audioIntro: "Beside Nairobi\u2019s Village Market\u2026 Enaki.",
     name: "Enaki",
     developer: "HassConsult",
@@ -515,7 +521,8 @@ const AFRAVIVA_PROPERTIES = [
   },
   {
     slug: "sensei",
-    audio: "assets/audio/sensei.mp3",  // placeholder: computer voice over a generated music bed
+    audio: "assets/audio/sensei.mp3",
+    audioPlaceholder: true,  // hides the Listen button; delete this line once the real recording replaces the placeholder file
     audioIntro: "On the shores of Nyali, Mombasa\u2026 Sensei.",
     name: "Sensei",
     developer: "HassConsult, AYCE Investments and Studio OMT Architects",
